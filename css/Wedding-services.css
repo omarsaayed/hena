@@ -1,0 +1,69 @@
+.navhomebg {
+  background-color: #ce5c60;
+}
+
+/* nav1 */
+.icons {
+  margin-right: 5px;
+  font-size: 15px;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* nav2 */
+.search-wrapper {
+  position: relative;
+  width: 220px;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  z-index: 2;
+  font-size: 0.9rem;
+}
+
+.search-input {
+  padding-left: 40px;
+  border-radius: 20px;
+  background-color: var(--bg-light);
+  border: 1px solid transparent;
+  height: 40px;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.search-input:focus {
+  background-color: #ffffff;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(223, 96, 99, 0.15);
+  outline: none;
+}
+
+.btn-download {
+  background-color: #ce5c60;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+
+  border: none;
+}
+
+.btn-download:hover {
+
+  transform: translateY(-2px);
+
+}
+.btn-download:hover {
+  background-color: #ce5c60;
+}
